@@ -18,7 +18,7 @@
        casos</a> 
        </li>
        <li><a href="https://github.com/NajwaLaabid/TemporalTagger/wiki/Como-depurar">Como depurar</a></li>
-       <li><a href="https://github.com/NajwaLaabid/TemporalTagger/wiki/Trabalho-Futuro">Trabalhos futuros</a> 
+       <li><a href="https://github.com/NajwaLaabid/TemporalTagger/wiki/Trabalhos-Futuros">Trabalhos futuros</a> 
        </li>
     </ul>
   </li>
